@@ -1,0 +1,14 @@
+{
+  "name": "context-budget",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Allocate context window token budgets across plan sections.",
+  "author": "T. Vesely",
+  "license": "MIT",
+  "scripts": {
+    "plan": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/plan.test.ts",
+    "check": "node --experimental-strip-types --check src/parse.ts && node --experimental-strip-types --check src/plan.ts && node --experimental-strip-types --check src/cli.ts"
+  }
+}
